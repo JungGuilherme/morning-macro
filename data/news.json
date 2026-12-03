@@ -1,49 +1,45 @@
 {
   "brasil": [
     {
-      "title": "Dow Jones Futuro recua às vésperas do relatório de emprego nos EUA; Bitcoin cai 6%",
-      "link": "https://www.infomoney.com.br/mercados/dow-jones-futuro-recua-as-vesperas-do-relatorio-de-emprego-nos-eua-bitcoin-cai-6/",
+      "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
       "source": "InfoMoney",
-      "published": "Thu, 03 Dec 2026 08:54:40 +0000"
+      "published": "Thu, 03 Dec 2026 14:28:54 +0000"
     },
     {
-      "title": "PIB fraco deveria “animar” a Bolsa, mas o Ibovespa caiu. Por quê?",
-      "link": "https://www.infomoney.com.br/mercados/pib-fraco-traria-uma-boa-noticia-para-bolsa-mas-nao-foi-o-que-aconteceu-entenda/",
+      "title": "Galípolo: desafio do Brasil agora é direcionar o crescimento para a produtividade",
+      "link": "https://www.infomoney.com.br/economia/galipolo-desafio-do-brasil-agora-e-direcionar-o-crescimento-para-a-produtividade/",
       "source": "InfoMoney",
-      "published": "Thu, 03 Dec 2026 08:00:00 +0000"
+      "published": "Thu, 03 Dec 2026 14:09:23 +0000"
     },
     {
-      "title": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta quinta-feira (3)",
-      "link": "https://www.moneytimes.com.br/agenda-economica-o-que-pode-mexer-com-a-bolsa-e-o-dolar-nesta-quinta-feira-mlem-4/",
+      "title": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)",
+      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/",
       "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 09:30:00 +0000"
-    },
-    {
-      "title": "Lotomania 3006 ofusca prêmio milionário na Lotofácil 3844 em noite de bola na trave na +Milionária",
-      "link": "https://www.moneytimes.com.br/lotomania-3066-ofusca-lotofacil-3844-loterias-resultados-rsgp/",
-      "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 09:17:27 +0000"
-    },
-    {
-      "title": "Tempo real: Ibovespa acompanha dados de produção industrial",
-      "link": "https://www.moneytimes.com.br/tempo-real-ibovespa-3-12-26-lils-davs/",
-      "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 09:00:00 +0000"
-    },
-    {
-      "title": "Por indícios de insolvência do Grupo Fictor, B3 suspende negociações da FASA (FASA3) na bolsa",
-      "link": "https://www.moneytimes.com.br/por-indicios-de-insolvencia-do-grupo-fictor-b3-suspende-negociacoes-da-fasa-fasa3-na-bolsa-fets/",
-      "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 08:52:00 +0000"
-    },
-    {
-      "title": "Relator apresenta parecer por redução da maioridade penal para 16 anos",
-      "link": "https://www.moneytimes.com.br/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos-fets/",
-      "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 07:10:00 +0000"
+      "published": "Thu, 03 Dec 2026 13:13:04 +0000"
     }
   ],
-  "eua": [],
-  "internacional": [],
-  "generated_at": "2026-12-03T09:59:25.931119+00:00"
+  "eua": [
+    {
+      "title": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
+      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
+      "source": "Investing.com",
+      "published": "2026-12-03 14:19:09"
+    }
+  ],
+  "internacional": [
+    {
+      "title": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
+      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
+      "source": "Investing.com",
+      "published": "2026-12-03 14:19:09"
+    },
+    {
+      "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
+      "link": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
+      "source": "Investing.com",
+      "published": "2026-12-03 14:18:55"
+    }
+  ],
+  "generated_at": "2026-12-03T14:42:29.048806+00:00"
 }
