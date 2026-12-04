@@ -1,45 +1,69 @@
 {
   "brasil": [
     {
-      "title": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026/",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
       "source": "InfoMoney",
-      "published": "Thu, 03 Dec 2026 14:28:54 +0000"
+      "published": "Fri, 04 Dec 2026 16:36:34 +0000"
     },
     {
-      "title": "Galípolo: desafio do Brasil agora é direcionar o crescimento para a produtividade",
-      "link": "https://www.infomoney.com.br/economia/galipolo-desafio-do-brasil-agora-e-direcionar-o-crescimento-para-a-produtividade/",
+      "title": "Brava Energia (BRAV3): ações caem forte com queda da produção e do petróleo",
+      "link": "https://www.infomoney.com.br/mercados/brava-energia-brav3-acoes-caem-forte-com-queda-da-producao-e-do-petroleo/",
       "source": "InfoMoney",
-      "published": "Thu, 03 Dec 2026 14:09:23 +0000"
+      "published": "Fri, 04 Dec 2026 16:02:44 +0000"
     },
     {
-      "title": "Ibovespa tem leve queda com novo pacote fiscal no radar; 5 coisas para saber antes de investir hoje (3)",
-      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-3-12-26-lils/",
+      "title": "Sentimento do consumidor nos EUA sobe a 55,7 em dezembro, mostra prévia",
+      "link": "https://www.infomoney.com.br/mercados/sentimento-do-consumidor-nos-eua-sobe-a-557-em-dezembro-mostra-previa/",
+      "source": "InfoMoney",
+      "published": "Fri, 04 Dec 2026 15:58:44 +0000"
+    },
+    {
+      "title": "Krugman: escândalo da Nvidia ameaça liderança tecnológica e poder geopolítico dos EUA",
+      "link": "https://www.infomoney.com.br/mundo/krugman-escandalo-da-nvidia-ameaca-lideranca-tecnologica-e-poder-geopolitico-dos-eua/",
+      "source": "InfoMoney",
+      "published": "Fri, 04 Dec 2026 15:56:51 +0000"
+    },
+    {
+      "title": "Nasdaq recua à medida que Nvidia e OpenAI alimentam novos temores com IA",
+      "link": "https://www.infomoney.com.br/mercados/nasdaq-e-sp-500-caem-com-nvidia-apos-noticia-de-atraso-de-relatorio-trimestral/",
+      "source": "InfoMoney",
+      "published": "Fri, 04 Dec 2026 15:53:07 +0000"
+    },
+    {
+      "title": "Brava (BRAV3) despenca 6% após produzir menos em novembro; Bradesco BBI pede calma",
+      "link": "https://www.moneytimes.com.br/brava-brav3-despenca-6-apos-produzir-menos-em-novembro-bradesco-bbi-pede-calma-rnda/",
       "source": "Money Times",
-      "published": "Thu, 03 Dec 2026 13:13:04 +0000"
+      "published": "Fri, 04 Dec 2026 15:51:58 +0000"
+    },
+    {
+      "title": "Wall Street tem tom misto com preocupações sobre setor tech e payroll mais fraco; Nasdaq cai 1%",
+      "link": "https://www.moneytimes.com.br/wall-street-abertura-4-12-26-lils/",
+      "source": "Money Times",
+      "published": "Fri, 04 Dec 2026 14:40:07 +0000"
+    },
+    {
+      "title": "Trump diz gostar de Lula e ter boa relação com ele, mas volta a criticar eleição do Brasil",
+      "link": "https://www.moneytimes.com.br/trump-diz-gostar-de-lula-e-ter-boa-relacao-com-ele-mas-volta-a-criticar-eleicao-do-brasil-jcav/",
+      "source": "Money Times",
+      "published": "Fri, 04 Dec 2026 14:12:20 +0000"
     }
   ],
   "eua": [
     {
-      "title": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
-      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
+      "title": "Dutch reject U.S. tweaks to ASML China curbs in Match Act, Bloomberg reports",
+      "link": "https://www.investing.com/news/stock-market-news/dutch-reject-us-tweaks-to-asml-china-curbs-in-match-act-bloomberg-reports-5067683",
       "source": "Investing.com",
-      "published": "2026-12-03 14:19:09"
+      "published": "2026-12-04 15:58:39"
     }
   ],
   "internacional": [
     {
-      "title": "Explainer-Nvidia faces new congressional push to curb China’s access to AI chips",
-      "link": "https://www.investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5064726",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
+      "link": "https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579",
       "source": "Investing.com",
-      "published": "2026-12-03 14:19:09"
-    },
-    {
-      "title": "Dollar rallies on Fed rate hike bets; holds above 160 yen",
-      "link": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
-      "source": "Investing.com",
-      "published": "2026-12-03 14:18:55"
+      "published": "2026-12-04 16:12:25"
     }
   ],
-  "generated_at": "2026-12-03T14:42:29.048806+00:00"
+  "generated_at": "2026-12-04T16:43:26.743520+00:00"
 }
