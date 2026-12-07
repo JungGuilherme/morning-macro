@@ -1,55 +1,56 @@
 {
   "brasil": [
     {
-      "title": "Dólar supera R$ 5,70 e avança 3,5% na semana, apesar de payroll fraco: o que explica?",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+      "title": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
       "source": "InfoMoney",
-      "published": "Fri, 04 Dec 2026 20:23:02 +0000"
+      "published": "Mon, 07 Dec 2026 21:23:09 +0000"
     },
     {
-      "title": "Zanin vota contra pedido para obrigar Alcolumbre a criar CPI do caso Master",
-      "link": "https://www.infomoney.com.br/politica/zanin-vota-contra-pedido-para-obrigar-alcolumbre-a-criar-cpi-do-caso-master/",
+      "title": "Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções",
+      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-07122026/",
       "source": "InfoMoney",
-      "published": "Fri, 04 Dec 2026 19:53:53 +0000"
+      "published": "Mon, 07 Dec 2026 20:33:04 +0000"
     },
     {
-      "title": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
-      "link": "https://www.moneytimes.com.br/petroleo-4-12-26-lils/",
+      "title": "Grupo do Habib’s pede prorrogação de proteção contra credores por mais 180 dias",
+      "link": "https://www.moneytimes.com.br/grupo-do-habibs-pede-prorrogacao-de-protecao-contra-credores-por-mais-180-dias-pads/",
       "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 20:25:20 +0000"
+      "published": "Mon, 07 Dec 2026 21:09:30 +0000"
     },
     {
-      "title": "Dólar tem leve alta e fecha a R$ 5,70 com pacote fiscal no radar; moeda salta 3% na semana",
-      "link": "https://www.moneytimes.com.br/dolar-4-12-26-lils/",
+      "title": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
+      "link": "https://www.moneytimes.com.br/petroleo-7-12-26-lils/",
       "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 20:08:00 +0000"
+      "published": "Mon, 07 Dec 2026 20:38:49 +0000"
     },
     {
-      "title": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
-      "link": "https://www.moneytimes.com.br/petrobras-avalia-apenas-mais-um-poco-para-verificar-comercialidade-de-descobertas-na-foz/",
+      "title": "Dólar cai a R$ 5,69 com novo pacote fiscal",
+      "link": "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
       "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 20:03:40 +0000"
+      "published": "Mon, 07 Dec 2026 20:15:31 +0000"
     },
     {
-      "title": "Dividendos: as melhores ações para ter na carteira agora, segundo BTG",
-      "link": "https://www.moneytimes.com.br/dividendos-as-melhores-acoes-para-ter-na-carteira-agora-segundo-btg/",
+      "title": "Ibovespa vai do céu ao inferno e cai 1% com novo pacote fiscal",
+      "link": "https://www.moneytimes.com.br/ibovespa-intradia-7-12-26-lils/",
       "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 19:59:42 +0000"
-    },
-    {
-      "title": "Lula sobre ministra negra para o STF: “não podem ter pressa”",
-      "link": "https://www.moneytimes.com.br/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-ccgg/",
-      "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 19:58:01 +0000"
-    },
-    {
-      "title": "Nem toda ação de saúde está na prescrição do Santander: banco rebaixa Fleury e Dasa e escolhe três favoritas",
-      "link": "https://www.moneytimes.com.br/nem-toda-acao-de-saude-esta-na-prescricao-do-santander-banco-rebaixa-fleury-e-dasa-e-escolhe-tres-favoritas-miql/",
-      "source": "Money Times",
-      "published": "Fri, 04 Dec 2026 19:27:39 +0000"
+      "published": "Mon, 07 Dec 2026 20:04:44 +0000"
     }
   ],
-  "eua": [],
+  "eua": [
+    {
+      "title": "Canadian cyber agency warned Thomson Reuters of possible hack by China in 2024",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-cyber-agency-warned-thomson-reuters-of-possible-hack-by-china-in-2024-5071794",
+      "source": "Investing.com",
+      "published": "2026-12-07 21:12:22"
+    },
+    {
+      "title": "Freight stocks sector analysis: FedEx screens best on value",
+      "link": "https://www.investing.com/news/stock-market-news/freight-stocks-sector-analysis-fedex-screens-best-on-value-93CH-5071747",
+      "source": "Investing.com",
+      "published": "2026-12-07 21:01:51"
+    }
+  ],
   "internacional": [],
-  "generated_at": "2026-12-04T20:28:42.644171+00:00"
+  "generated_at": "2026-12-07T21:33:25.039611+00:00"
 }
