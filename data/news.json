@@ -1,56 +1,87 @@
 {
   "brasil": [
     {
-      "title": "Ibovespa: após subir 1%, por que índice fechou em queda com anúncio do pacote fiscal?",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
+      "title": "BC anuncia rolagem de swaps cambiais de fevereiro",
+      "link": "https://www.infomoney.com.br/economia/bc-anuncia-rolagem-de-swaps-cambiais-de-fevereiro/",
       "source": "InfoMoney",
-      "published": "Mon, 07 Dec 2026 21:23:09 +0000"
+      "published": "Mon, 07 Dec 2026 22:57:52 +0000"
     },
     {
-      "title": "Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções",
-      "link": "https://www.infomoney.com.br/mercados/petroleo-abertura-fechamento-ira-eua-07122026/",
+      "title": "Juro alto é “anticorpo” contra irresponsabilidade fiscal, diz Gustavo Franco",
+      "link": "https://www.infomoney.com.br/economia/gustavo-franco-juro-alto-anticorpo-irresponsabilidade-fiscal/",
       "source": "InfoMoney",
-      "published": "Mon, 07 Dec 2026 20:33:04 +0000"
+      "published": "Mon, 07 Dec 2026 22:49:47 +0000"
     },
     {
-      "title": "Grupo do Habib’s pede prorrogação de proteção contra credores por mais 180 dias",
-      "link": "https://www.moneytimes.com.br/grupo-do-habibs-pede-prorrogacao-de-protecao-contra-credores-por-mais-180-dias-pads/",
-      "source": "Money Times",
-      "published": "Mon, 07 Dec 2026 21:09:30 +0000"
+      "title": "BC anuncia leilões de linha no total de até US$ 2 bi para terça-feira",
+      "link": "https://www.infomoney.com.br/economia/bc-anuncia-leiloes-de-linha-no-total-de-ate-us-2-bi-para-terca-feira/",
+      "source": "InfoMoney",
+      "published": "Mon, 07 Dec 2026 22:34:39 +0000"
     },
     {
-      "title": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
-      "link": "https://www.moneytimes.com.br/petroleo-7-12-26-lils/",
-      "source": "Money Times",
-      "published": "Mon, 07 Dec 2026 20:38:49 +0000"
+      "title": "Pacote fiscal sozinho não estabiliza a dívida, diz Guilherme Mello, do Planejamento",
+      "link": "https://www.infomoney.com.br/politica/pacote-fiscal-sozinho-nao-estabiliza-a-divida-diz-guilherme-mello-do-planejamento/",
+      "source": "InfoMoney",
+      "published": "Mon, 07 Dec 2026 22:17:15 +0000"
     },
     {
-      "title": "Dólar cai a R$ 5,69 com novo pacote fiscal",
-      "link": "https://www.moneytimes.com.br/dolar-7-12-26-lils/",
+      "title": "ISA Energia (ISAE4) pagará R$ 425,6 milhões em JCP; veja quem tem direito",
+      "link": "https://www.moneytimes.com.br/isa-energia-isae4-pagara-r-4256-milhoes-em-jcp-veja-quem-tem-direito-rnda/",
       "source": "Money Times",
-      "published": "Mon, 07 Dec 2026 20:15:31 +0000"
+      "published": "Mon, 07 Dec 2026 23:13:43 +0000"
     },
     {
-      "title": "Ibovespa vai do céu ao inferno e cai 1% com novo pacote fiscal",
-      "link": "https://www.moneytimes.com.br/ibovespa-intradia-7-12-26-lils/",
+      "title": "C&A (CEAB3) adota escala 5×2 em todas as suas lojas no Brasil",
+      "link": "https://www.moneytimes.com.br/ca-ceab3-adota-escala-5x2-em-todas-as-suas-lojas-no-brasil-pads/",
       "source": "Money Times",
-      "published": "Mon, 07 Dec 2026 20:04:44 +0000"
+      "published": "Mon, 07 Dec 2026 22:04:50 +0000"
+    },
+    {
+      "title": "Fertilizantes Tocantins reduz fatia na AgroGalaxy (AGXY3) após conversão de dívida em ações",
+      "link": "https://www.moneytimes.com.br/fertilizantes-tocantins-reduz-fatia-na-agrogalaxy-agxy3-apos-conversao-de-divida-em-acoes-pads/",
+      "source": "Money Times",
+      "published": "Mon, 07 Dec 2026 21:43:10 +0000"
+    },
+    {
+      "title": "Ibovespa completa 5º pregão negativo com tombo de bancos após novo pacote fiscal; dólar cai a R$ 5,69",
+      "link": "https://www.moneytimes.com.br/ibovespa-7-12-26-lils/",
+      "source": "Money Times",
+      "published": "Mon, 07 Dec 2026 21:35:18 +0000"
     }
   ],
   "eua": [
     {
-      "title": "Canadian cyber agency warned Thomson Reuters of possible hack by China in 2024",
-      "link": "https://www.investing.com/news/stock-market-news/canadian-cyber-agency-warned-thomson-reuters-of-possible-hack-by-china-in-2024-5071794",
+      "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
+      "link": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
       "source": "Investing.com",
-      "published": "2026-12-07 21:12:22"
+      "published": "2026-12-08 01:00:39"
     },
     {
-      "title": "Freight stocks sector analysis: FedEx screens best on value",
-      "link": "https://www.investing.com/news/stock-market-news/freight-stocks-sector-analysis-fedex-screens-best-on-value-93CH-5071747",
+      "title": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
       "source": "Investing.com",
-      "published": "2026-12-07 21:01:51"
+      "published": "2026-12-08 00:36:06"
     }
   ],
-  "internacional": [],
-  "generated_at": "2026-12-07T21:33:25.039611+00:00"
+  "internacional": [
+    {
+      "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+      "link": "https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
+      "source": "Investing.com",
+      "published": "2026-12-08 01:06:24"
+    },
+    {
+      "title": "Gold prices mixed as investors weigh Fed outlook ahead of policy meeting",
+      "link": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-investors-weigh-fed-outlook-ahead-of-policy-meeting-5072260",
+      "source": "Investing.com",
+      "published": "2026-12-08 01:04:18"
+    },
+    {
+      "title": "Takeaways from Nvidia lawyer’s testimony on China chip sales",
+      "link": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-lawyers-testimony-on-china-chip-sales-5072248",
+      "source": "Investing.com",
+      "published": "2026-12-08 01:00:39"
+    }
+  ],
+  "generated_at": "2026-12-08T01:31:18.604190+00:00"
 }
