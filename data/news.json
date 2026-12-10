@@ -1,34 +1,22 @@
 {
   "brasil": [
     {
+      "title": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
+      "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
+      "source": "InfoMoney",
+      "published": "Wed, 09 Dec 2026 23:29:28 +0000"
+    },
+    {
+      "title": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
+      "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
+      "source": "InfoMoney",
+      "published": "Wed, 09 Dec 2026 23:21:00 +0000"
+    },
+    {
       "title": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
       "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
       "source": "InfoMoney",
       "published": "Wed, 09 Dec 2026 22:54:42 +0000"
-    },
-    {
-      "title": "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa",
-      "link": "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/",
-      "source": "InfoMoney",
-      "published": "Wed, 09 Dec 2026 22:27:31 +0000"
-    },
-    {
-      "title": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-      "link": "https://www.infomoney.com.br/onde-investir/selic-fica-em-1375-veja-quanto-rendem-r-10-mil-em-cdb-tesouro-lca-e-poupanca/",
-      "source": "InfoMoney",
-      "published": "Wed, 09 Dec 2026 22:25:01 +0000"
-    },
-    {
-      "title": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-      "link": "https://www.infomoney.com.br/onde-investir/13-acoes-devem-pagar-dividendos-acima-do-cdi-com-selic-em-1375-veja-quais/",
-      "source": "InfoMoney",
-      "published": "Wed, 09 Dec 2026 22:24:37 +0000"
-    },
-    {
-      "title": "Ao vivo: XP e Monte Bravo analisam o Copom e a renda fixa para 2027",
-      "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
-      "source": "InfoMoney",
-      "published": "Wed, 09 Dec 2026 22:21:58 +0000"
     },
     {
       "title": "Selic a 12,50% em 2027: BV prevê retomada dos cortes, mas alerta para risco de recessão",
@@ -47,9 +35,35 @@
       "link": "https://www.moneytimes.com.br/comunicado-do-copom-afasta-qualquer-chance-de-cortes-nos-juros-no-inicio-de-2027-dizem-economistas-mlim/",
       "source": "Money Times",
       "published": "Wed, 09 Dec 2026 22:47:37 +0000"
+    },
+    {
+      "title": "Nvidia envia formulário à SEC após uma semana de atraso, reduz salário de Huang e ações sobem no after hours",
+      "link": "https://www.moneytimes.com.br/nvidia-envia-formulario-q-10-a-sec-apos-uma-semana-de-atraso-e-reduz-salario-de-huang-ccgg/",
+      "source": "Money Times",
+      "published": "Wed, 09 Dec 2026 22:39:31 +0000"
+    },
+    {
+      "title": "Como o Ibovespa vai reagir? EWZ tem reação tímida à manutenção da Selic",
+      "link": "https://www.moneytimes.com.br/como-o-ibovespa-vai-reagir-ewz-tem-reacao-timida-a-manutencao-da-selic/",
+      "source": "Money Times",
+      "published": "Wed, 09 Dec 2026 22:33:33 +0000"
     }
   ],
-  "eua": [],
-  "internacional": [],
-  "generated_at": "2026-12-09T23:13:42.150082+00:00"
+  "eua": [
+    {
+      "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+      "link": "https://www.investing.com/news/stock-market-news/gold-prices-mixed-as-fed-signals-further-rate-hikes-investors-await-cpi-data-5077954",
+      "source": "Investing.com",
+      "published": "2026-12-10 01:29:12"
+    }
+  ],
+  "internacional": [
+    {
+      "title": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away",
+      "link": "https://www.investing.com/news/economy-news/analysishumanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away-5077981",
+      "source": "Investing.com",
+      "published": "2026-12-10 02:00:21"
+    }
+  ],
+  "generated_at": "2026-12-10T02:35:49.979092+00:00"
 }
