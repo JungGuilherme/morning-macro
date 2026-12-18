@@ -1,16 +1,22 @@
 {
   "brasil": [
     {
-      "title": "Dívida pública pode chegar a 109,7% do PIB em 2037, projeta IFI",
-      "link": "https://www.infomoney.com.br/economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-projeta-ifi/",
+      "title": "Menos IA, mais Europa: por que analistas apostam nas Bolsas da região para 2027?",
+      "link": "https://www.infomoney.com.br/mercados/menos-ia-mais-europa-por-que-analistas-apostam-nas-bolsas-da-regiao-para-2027/",
       "source": "InfoMoney",
-      "published": "Fri, 18 Dec 2026 14:30:00 +0000"
+      "published": "Fri, 18 Dec 2026 17:21:07 +0000"
     },
     {
-      "title": "Arrecadação federal cresce 6,8% em novembro e é recorde para o mês, mostra Receita",
-      "link": "https://www.infomoney.com.br/economia/arrecadacao-federal-cresce-68-em-novembro-e-e-recorde-para-o-mes-mostra-receita/",
+      "title": "Ibovespa Hoje Ao Vivo: Bolsa oscila e ronda os 165 mil pontos",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
       "source": "InfoMoney",
-      "published": "Fri, 18 Dec 2026 14:15:02 +0000"
+      "published": "Fri, 18 Dec 2026 16:21:55 +0000"
+    },
+    {
+      "title": "Bolsas da Europa fecham em alta de olho na trajetória dos juros",
+      "link": "https://www.moneytimes.com.br/europa-18-12-26-davs/",
+      "source": "Money Times",
+      "published": "Fri, 18 Dec 2026 17:18:37 +0000"
     },
     {
       "title": "Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas",
@@ -29,21 +35,16 @@
       "link": "https://www.moneytimes.com.br/arrecadacao-federal-cresce-68-em-novembro-com-ajuda-de-ganhos-atipicos-e-marca-recorde-para-o-mes-mlem/",
       "source": "Money Times",
       "published": "Fri, 18 Dec 2026 14:29:08 +0000"
-    },
-    {
-      "title": "Ibovespa cai com Orçamento de 2027 em foco; 5 coisas para saber antes de investir hoje (18)",
-      "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-18-12-26-lils/",
-      "source": "Money Times",
-      "published": "Fri, 18 Dec 2026 13:15:20 +0000"
-    },
-    {
-      "title": "Descubra como buscar renda semanal em dólar sem precisar sair do Brasil",
-      "link": "https://www.moneytimes.com.br/descubra-como-buscar-renda-semanal-em-dolar-sem-precisar-sair-do-brasil-lbrdgm114/",
-      "source": "Money Times",
-      "published": "Fri, 18 Dec 2026 13:00:00 +0000"
     }
   ],
   "eua": [],
-  "internacional": [],
-  "generated_at": "2026-12-18T14:48:04.396306+00:00"
+  "internacional": [
+    {
+      "title": "Trump to review White House report on Fed’s Cook ’soon,’ Hassett says",
+      "link": "https://www.investing.com/news/economy-news/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says-5095147",
+      "source": "Investing.com",
+      "published": "2026-12-18 17:13:19"
+    }
+  ],
+  "generated_at": "2026-12-18T17:29:21.774974+00:00"
 }
