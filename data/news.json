@@ -1,55 +1,56 @@
 {
   "brasil": [
     {
-      "title": "CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3",
-      "link": "https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/",
+      "title": "Dólar hoje fecha estável com atenção ao Focus e em dia de baixa liquidez",
+      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-21122026/",
       "source": "InfoMoney",
-      "published": "Mon, 21 Dec 2026 17:18:17 +0000"
+      "published": "Mon, 21 Dec 2026 20:42:17 +0000"
     },
     {
-      "title": "Startups: BC endurece regras para fintechs e exchanges de cripto",
-      "link": "https://www.infomoney.com.br/business/startups-bc-endurece-regras-para-fintechs-e-exchanges-de-cripto/",
+      "title": "Qual a origem da fortuna das famílias mais ricas do mundo?",
+      "link": "https://www.infomoney.com.br/mundo/origem-fortuna-familias-mais-ricas-mundo/",
       "source": "InfoMoney",
-      "published": "Mon, 21 Dec 2026 16:00:54 +0000"
+      "published": "Mon, 21 Dec 2026 20:00:00 +0000"
     },
     {
-      "title": "PRIO, PetroChina, TotalEnergies e ExxonMobil vencem cargas de petróleo em leilão",
-      "link": "https://www.infomoney.com.br/mercados/prio-petrochina-totalenergies-e-exxonmobil-vencem-cargas-de-petroleo-em-leilao/",
-      "source": "InfoMoney",
-      "published": "Mon, 21 Dec 2026 15:54:44 +0000"
-    },
-    {
-      "title": "Bolsas da Europa acompanham otimismo de NY com IA e fecham em alta",
-      "link": "https://www.moneytimes.com.br/europa-21-12-26-lils/",
+      "title": "CVM absolve Seara e dois executivos acusados em caso envolvendo suposta manipulação de preço",
+      "link": "https://www.moneytimes.com.br/cvm-absolve-seara-e-dois-executivos-acusados-em-caso-envolvendo-suposta-manipulacao-de-preco/",
       "source": "Money Times",
-      "published": "Mon, 21 Dec 2026 17:33:55 +0000"
+      "published": "Mon, 21 Dec 2026 20:20:46 +0000"
     },
     {
-      "title": "Moraes reduz penas de mais 27 condenados por atos golpistas",
-      "link": "https://www.moneytimes.com.br/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas/",
+      "title": "Dólar acompanha fraqueza externa e cai a R$ 5,65; fiscal fica no radar",
+      "link": "https://www.moneytimes.com.br/dolar-21-12-26-lils/",
       "source": "Money Times",
-      "published": "Mon, 21 Dec 2026 16:45:31 +0000"
+      "published": "Mon, 21 Dec 2026 20:03:14 +0000"
     },
     {
-      "title": "Gol (GOLL4), Neoenergia (NEOE3), Oi (OIBR3) e mais: as empresas que deram adeus à bolsa de valores brasileira neste ano",
-      "link": "https://www.moneytimes.com.br/gol-goll4-neoenergia-neoe3-oi-oibr3-e-mais-as-empresas-que-deram-adeus-a-bolsa-de-valores-brasileira-neste-ano-davs/",
+      "title": "Ouro cai 1% pressionado por expectativas de juros elevados",
+      "link": "https://www.moneytimes.com.br/ouro-21-12-26-lils/",
       "source": "Money Times",
-      "published": "Mon, 21 Dec 2026 16:01:00 +0000"
+      "published": "Mon, 21 Dec 2026 19:15:15 +0000"
     },
     {
-      "title": "2027 será um ano de ajustes e baixo crescimento, avalia especialista da GT Capital",
-      "link": "https://www.moneytimes.com.br/2027-sera-um-ano-de-ajustes-e-baixo-crescimento-avalia-especialista-da-gt-capital/",
+      "title": "Poucas ideias: CEO da Casas Bahia comenta resultados em 14 minutos e promete plano de RJ na próxima semana",
+      "link": "https://www.moneytimes.com.br/poucas-ideias-ceo-e-cfo-da-casas-bahia-bhia3-comentam-resultados-em-menos-de-20-minutos-e-prometem-plano-de-rj-para-semana-que-vem-bdap/",
       "source": "Money Times",
-      "published": "Mon, 21 Dec 2026 15:56:36 +0000"
+      "published": "Mon, 21 Dec 2026 17:57:28 +0000"
     },
     {
-      "title": "Smart Fit (SMFT3) sobe até 5% com mercado de olho em expansão na América Latina",
-      "link": "https://www.moneytimes.com.br/smart-fit-smft3-sobe-ate-5-com-mercado-de-olho-em-expansao-na-america-latina-lils/",
+      "title": "Toffoli homologa acordo e adia para 1º de março o início da reforma tributária",
+      "link": "https://www.moneytimes.com.br/toffoli-homologa-acordo-e-adia-para-1o-de-marco-o-inicio-da-reforma-tributaria-rmjk/",
       "source": "Money Times",
-      "published": "Mon, 21 Dec 2026 15:35:39 +0000"
+      "published": "Mon, 21 Dec 2026 17:52:06 +0000"
     }
   ],
   "eua": [],
-  "internacional": [],
-  "generated_at": "2026-12-21T17:42:31.469453+00:00"
+  "internacional": [
+    {
+      "title": "Fate of Fed’s rate-projection chart uncertain as Warsh retools public communications",
+      "link": "https://www.investing.com/news/economy-news/fate-of-feds-rateprojection-chart-uncertain-as-warsh-retools-public-communications-5097795",
+      "source": "Investing.com",
+      "published": "2026-12-21 20:36:27"
+    }
+  ],
+  "generated_at": "2026-12-21T20:53:45.416806+00:00"
 }
