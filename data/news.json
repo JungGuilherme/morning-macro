@@ -1,28 +1,34 @@
 {
   "brasil": [
     {
-      "title": "Bolsas dos EUA fecham em alta após extensão da trégua comercial entre EUA e China",
-      "link": "https://www.infomoney.com.br/mercados/bolsas-norte-americanas-sobem-apos-extensao-da-tregua-comercial-entre-eua-e-china/",
+      "title": "Bolsa brasileira deve depender mais do capital estrangeiro em 2027; entenda os riscos",
+      "link": "https://www.infomoney.com.br/mercados/bolsa-brasileira-deve-depender-mais-do-capital-estrangeiro-em-2027-entenda-os-riscos/",
       "source": "InfoMoney",
-      "published": "Thu, 24 Dec 2026 18:19:41 +0000"
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000"
     },
     {
-      "title": "Índice de ADRs do Brasil fecha em alta de 0,21%, seguindo Wall Street; veja destaques",
-      "link": "https://www.infomoney.com.br/mercados/indice-de-adrs-brasileiros-vespera-natal-24122026/",
-      "source": "InfoMoney",
-      "published": "Thu, 24 Dec 2026 18:16:36 +0000"
+      "title": "Ações caem no Japão e na China no pregão de Natal",
+      "link": "https://www.moneytimes.com.br/acoes-caem-no-japao-e-na-china-no-pregao-de-natal-lmrs/",
+      "source": "Money Times",
+      "published": "Fri, 25 Dec 2026 14:31:52 +0000"
     },
     {
-      "title": "Bolsa Família terá pagamentos em apenas quatro dias úteis por mês a partir de março",
-      "link": "https://www.infomoney.com.br/minhas-financas/bolsa-familia-tera-pagamentos-em-apenas-quatro-dias-uteis-por-mes-a-partir-de-marco/",
-      "source": "InfoMoney",
-      "published": "Thu, 24 Dec 2026 18:15:00 +0000"
+      "title": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para contramedidas",
+      "link": "https://www.moneytimes.com.br/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-contramedidas-lmrs/",
+      "source": "Money Times",
+      "published": "Fri, 25 Dec 2026 12:56:55 +0000"
     },
     {
-      "title": "Milei admite queda do PIB, mas descarta recessão na Argentina",
-      "link": "https://www.infomoney.com.br/economia/milei-admite-queda-do-pib-mas-descarta-recessao-na-argentina/",
-      "source": "InfoMoney",
-      "published": "Thu, 24 Dec 2026 18:07:14 +0000"
+      "title": "Moraes reduz pena de mais 57 condenados em atos de 8 de Janeiro; 336 já foram beneficiados",
+      "link": "https://www.moneytimes.com.br/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-ja-foram-beneficiados-lmrs/",
+      "source": "Money Times",
+      "published": "Fri, 25 Dec 2026 11:37:28 +0000"
+    },
+    {
+      "title": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
+      "link": "https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/",
+      "source": "Money Times",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
     },
     {
       "title": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
@@ -41,41 +47,53 @@
       "link": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
       "source": "Money Times",
       "published": "Thu, 24 Dec 2026 14:06:53 +0000"
-    },
-    {
-      "title": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
-      "link": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
-      "source": "Money Times",
-      "published": "Thu, 24 Dec 2026 14:04:02 +0000"
     }
   ],
   "eua": [
     {
-      "title": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
-      "published": "2026-12-24 18:24:22"
+      "published": "2026-12-25 12:30:23"
     },
     {
-      "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
       "source": "Investing.com",
-      "published": "2026-12-24 18:10:46"
+      "published": "2026-12-25 10:18:56"
+    },
+    {
+      "title": "China plans higher fiscal spending in 2027 to support economic growth",
+      "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+      "source": "Investing.com",
+      "published": "2026-12-25 06:18:36"
+    },
+    {
+      "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+      "link": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+      "source": "Investing.com",
+      "published": "2026-12-25 05:12:22"
     }
   ],
   "internacional": [
     {
-      "title": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
-      "published": "2026-12-24 18:18:22"
+      "published": "2026-12-25 12:30:23"
     },
     {
-      "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "title": "China’s central bank vows to maintain financial market stability",
+      "link": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
       "source": "Investing.com",
-      "published": "2026-12-24 18:10:46"
+      "published": "2026-12-25 11:13:11"
+    },
+    {
+      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global   Investing.com",
+      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
+      "source": "Investing.com",
+      "published": "2026-12-25 10:18:56"
     }
   ],
-  "generated_at": "2026-12-24T18:26:34.450761+00:00"
+  "generated_at": "2026-12-25T15:33:29.500907+00:00"
 }
