@@ -1,43 +1,45 @@
 {
   "brasil": [
     {
-      "title": "Dólar hoje cai ainda refletindo tensões entre Estados Unidos e Cuba",
-      "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
+      "title": "Governo deve fechar 2026 com déficit primário de até 0,5% do PIB, diz Tesouro",
+      "link": "https://www.infomoney.com.br/economia/governo-deve-fechar-2026-com-deficit-primario-de-ate-05-do-pib-diz-tesouro/",
       "source": "InfoMoney",
-      "published": "Tue, 29 Dec 2026 16:01:21 +0000"
+      "published": "Tue, 29 Dec 2026 18:57:37 +0000"
+    },
+    {
+      "title": "Ouro fecha em queda de 1% com dólar forte e de olho na ata do Fed",
+      "link": "https://www.moneytimes.com.br/ouro-fecha-em-queda-com-dolar-forte-e-de-olho-na-ata-do-fed-davs/",
+      "source": "Money Times",
+      "published": "Tue, 29 Dec 2026 19:29:22 +0000"
+    },
+    {
+      "title": "Bolsas da Europa fecham de lado, de olho em conflitos geopolíticos e com liquidez reduzida",
+      "link": "https://www.moneytimes.com.br/bolsas-da-europa-fecham-de-lado-de-olho-em-conflitos-geopoliticos-e-com-liquidez-reduzida-jcav/",
+      "source": "Money Times",
+      "published": "Tue, 29 Dec 2026 17:11:47 +0000"
     },
     {
       "title": "Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba",
       "link": "https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/",
       "source": "Money Times",
       "published": "Tue, 29 Dec 2026 15:28:22 +0000"
-    },
-    {
-      "title": "Fora do radar do Ibovespa: 32 ativos mais que dobram volume de negociação na B3 em 2026",
-      "link": "https://www.moneytimes.com.br/fora-do-radar-do-ibovespa-32-ativos-mais-que-dobram-volume-de-negociacao-na-b3-em-2026-jcav/",
-      "source": "Money Times",
-      "published": "Tue, 29 Dec 2026 14:50:38 +0000"
-    },
-    {
-      "title": "Magazine Luiza (MGLU3) cai na bolsa após negar acordo com gigante chinesa",
-      "link": "https://www.moneytimes.com.br/magazine-luiza-mglu3-cai-na-bolsa-apos-negar-acordo-com-gigante-chinesa/",
-      "source": "Money Times",
-      "published": "Tue, 29 Dec 2026 13:53:56 +0000"
-    },
-    {
-      "title": "Ibovespa sobe de olho na ‘inflação do aluguel’ e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29)",
-      "link": "https://www.moneytimes.com.br/ibovespa-sobe-de-olho-de-olho-na-inflacao-do-aluguel-e-dados-do-mercado-de-trabalho-5-coisas-para-saber-antes-de-investir-hoje-29-davs/",
-      "source": "Money Times",
-      "published": "Tue, 29 Dec 2026 13:33:47 +0000"
-    },
-    {
-      "title": "De queridinhas a preocupação: as três ações para evitar em 2027, segundo especialistas",
-      "link": "https://www.moneytimes.com.br/de-queridinhas-a-preocupacao-as-tres-acoes-para-evitar-em-2027-segundo-especialistas-mlem/",
-      "source": "Money Times",
-      "published": "Tue, 29 Dec 2026 13:32:11 +0000"
     }
   ],
-  "eua": [],
-  "internacional": [],
-  "generated_at": "2026-12-29T16:18:55.023776+00:00"
+  "eua": [
+    {
+      "title": "FOMC minutes and oil inventories among key data due Wednesday",
+      "link": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+      "source": "Investing.com",
+      "published": "2026-12-29 19:00:46"
+    }
+  ],
+  "internacional": [
+    {
+      "title": "FOMC minutes and oil inventories among key data due Wednesday",
+      "link": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+      "source": "Investing.com",
+      "published": "2026-12-29 19:00:46"
+    }
+  ],
+  "generated_at": "2026-12-29T19:43:05.658359+00:00"
 }
