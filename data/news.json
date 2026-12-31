@@ -1,30 +1,6 @@
 {
   "brasil": [
     {
-      "title": "Japão recebe 2027 com show de 2.027 drones; veja imagens",
-      "link": "https://www.infomoney.com.br/mundo/japao-recebe-2027-com-show-de-2-027-drones-veja-imagens/",
-      "source": "InfoMoney",
-      "published": "Thu, 31 Dec 2026 15:45:22 +0000"
-    },
-    {
-      "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-      "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
-      "source": "InfoMoney",
-      "published": "Thu, 31 Dec 2026 15:35:00 +0000"
-    },
-    {
-      "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
-      "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
-      "source": "InfoMoney",
-      "published": "Thu, 31 Dec 2026 15:06:01 +0000"
-    },
-    {
-      "title": "Bancos holandeses enfrentam forte aumento de incidentes cibernéticos",
-      "link": "https://www.infomoney.com.br/mundo/bancos-holandeses-enfrentam-forte-aumento-de-incidentes-ciberneticos/",
-      "source": "InfoMoney",
-      "published": "Thu, 31 Dec 2026 14:56:55 +0000"
-    },
-    {
       "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
       "link": "https://www.moneytimes.com.br/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado/",
       "source": "Money Times",
@@ -47,9 +23,33 @@
       "link": "https://www.moneytimes.com.br/b3-abre-no-ano-novo-saiba-como-ficam-as-negociacoes-na-bolsa-atendimento-dos-bancos-e-mais-mlem/",
       "source": "Money Times",
       "published": "Thu, 31 Dec 2026 09:30:00 +0000"
+    },
+    {
+      "title": "Fachin autoriza antecipação do pagamento de R$ 3 bi em precatórios; veja os 7 Estados beneficiados",
+      "link": "https://www.moneytimes.com.br/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados/",
+      "source": "Money Times",
+      "published": "Wed, 30 Dec 2026 23:37:43 +0000"
+    },
+    {
+      "title": "Gringos na bolsa: estrangeiros sacam R$ 533 milhões em um dia; saldo do ano é de R$ 8 bilhões",
+      "link": "https://www.moneytimes.com.br/b3-investidores-estrangeiros-retiram-r-533-mi-da-bolsa-em-28-12-saldo-do-ano-e-de-r-8-bi/",
+      "source": "Money Times",
+      "published": "Wed, 30 Dec 2026 23:34:28 +0000"
+    },
+    {
+      "title": "IPTU mais caro em São Paulo: Prefeitura reajusta cálculo do imposto em 5% para 2027",
+      "link": "https://www.moneytimes.com.br/prefeitura-de-sp-reajusta-calculo-do-iptu-em-5-para-2027/",
+      "source": "Money Times",
+      "published": "Wed, 30 Dec 2026 23:30:39 +0000"
+    },
+    {
+      "title": "CMN reduz juros para parte do Minha Casa, Minha Vida; confira a faixa contemplada",
+      "link": "https://www.moneytimes.com.br/conselho-monetario-reduz-juros-para-parte-do-minha-casa-minha-vida/",
+      "source": "Money Times",
+      "published": "Wed, 30 Dec 2026 23:27:09 +0000"
     }
   ],
   "eua": [],
   "internacional": [],
-  "generated_at": "2026-12-31T16:07:31.787775+00:00"
+  "generated_at": "2026-12-31T19:38:10.795301+00:00"
 }
