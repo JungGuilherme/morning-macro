@@ -1,6 +1,12 @@
 {
   "brasil": [
     {
+      "title": "Cartões de crédito terão novas regras a partir de janeiro",
+      "link": "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
+      "source": "InfoMoney",
+      "published": "Fri, 01 Jan 2027 18:00:00 +0000"
+    },
+    {
       "title": "Confira os números da Mega da Virada de 2026",
       "link": "https://www.moneytimes.com.br/confira-numeros-mega-da-virada-sorteio-rsgp/",
       "source": "Money Times",
@@ -27,13 +33,19 @@
   ],
   "eua": [
     {
-      "title": "China vows countermeasures over US law banning Chinese cars",
-      "link": "https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+      "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+      "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
       "source": "Investing.com",
-      "published": "2027-01-01 05:12:19"
+      "published": "2027-01-01 19:00:49"
     }
   ],
   "internacional": [
+    {
+      "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+      "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+      "source": "Investing.com",
+      "published": "2027-01-01 19:00:49"
+    },
     {
       "title": "US chip curbs on China set to become law, risking renewed trade tensions",
       "link": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
@@ -41,5 +53,5 @@
       "published": "2027-01-01 14:36:31"
     }
   ],
-  "generated_at": "2027-01-01T16:28:34.527290+00:00"
+  "generated_at": "2027-01-01T19:34:29.128154+00:00"
 }
